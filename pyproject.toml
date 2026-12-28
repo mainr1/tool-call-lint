@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-call-lint"
+version = "0.1.0"
+description = "Zero-dependency Python library and CLI for validating LLM tool-calling JSON schemas, argument types, and multi-turn agent tool traces."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "mainr1" }]
+dependencies = []
+
+[project.scripts]
+tool-call-lint = "tool_call_lint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
